@@ -21,7 +21,7 @@ export const BurgerConstructorUI = ({
 }: BurgerConstructorUIProps): React.JSX.Element => (
   <section className={styles.burger_constructor}>
     {constructorItems.bun ? (
-      <div className={`${styles.element} mb-4 mr-4`}>
+      <div className={`${styles.element} mb-4 mr-4`} data-testid="constructor-bun-top">
         <ConstructorElement
           type="top"
           isLocked
@@ -56,7 +56,10 @@ export const BurgerConstructorUI = ({
       )}
     </ul>
     {constructorItems.bun ? (
-      <div className={`${styles.element} mt-4 mr-4`}>
+      <div
+        className={`${styles.element} mt-4 mr-4`}
+        data-testid="constructor-bun-bottom"
+      >
         <ConstructorElement
           type="bottom"
           isLocked
